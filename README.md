@@ -88,5 +88,5 @@ Tested on gold answers from IBM FinQA (n=30):
 
 ## Author
 
-**Rishabh Karthik Ramesh** — MS Computer Engineering, Virginia Tech  
+**Rishabh Karthik Ramesh** - MS Computer Engineering, Virginia Tech  
 [LinkedIn](https://www.linkedin.com/in/rishabh-karthik-ramesh/) · [GitHub](https://github.com/RishCapitalent18) · rishabhkramesh@gmail.com
